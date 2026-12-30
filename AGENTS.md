@@ -1,6 +1,6 @@
-# Oru Viewer Contributor & Agent Guidance
+# Oru Viewer Core Contributor & Agent Guidance
 
-Oru Viewer is the cross-platform reader and serverless subscription client for `.oru` interactive books (**Tauri v2 / Rust** host + **unified responsive UI**). Headless Astro project inspection and `.oru` archive packaging belong exclusively to **[Oru-Maker-Core](https://github.com/seyalco/Oru-Maker-Core)**, while visual desktop authoring and local media vaults belong exclusively to **[Oru-Studio](https://github.com/seyalco/Oru-Studio)**.
+**Oru Viewer Core** (`Oru-Viewer-Core`) is the reusable Rust viewing core, zero-extract streaming runtime, sidecar state engine, and reference viewer wrapper for `.oru` interactive books. Its flagship end-user consumer is **[Oru-Studio](https://github.com/seyalco/Oru-Studio)** (which combines personal authoring, subscriptions, Explore, and the embedded `.oru` viewer). Headless Astro project inspection and `.oru` archive packaging belong exclusively to **[Oru-Maker-Core](https://github.com/seyalco/Oru-Maker-Core)**.
 
 Before changing architecture, container handling, host-guest bridge contracts, translation security, subscription sync, or UI structure, read **[docs/foundation/](docs/foundation/README.md)** and **[docs/format-spec.md](docs/format-spec.md)**. If a proposed change conflicts with a recorded foundation decision, state the conflict explicitly and update the corresponding decision file in the same change—never bypass it silently.
 
@@ -47,4 +47,4 @@ Activate the matching skill in `skills/` (auto-discovered via `.agents/skills.js
 
 ## Cross-Repository Contract Synchronization
 
-`docs/format-spec.md` defines the shared wire format (`manifest.json`, `.oru` ZIP rules, `window.oru` v1 API, and `oru-feed.json`) between `Oru-Viewer` and `Oru-Maker`. Any schema addition or change must remain backward-compatible within major format version `1` and must be synchronized with `Oru-Maker/docs/format-spec.md`.
+`docs/format-spec.md` defines the shared wire format (`manifest.json`, `.oru` ZIP rules, `window.oru` v1 API, and `oru-feed.json`) between `Oru-Viewer-Core` and `Oru-Maker-Core`. Any schema addition or change must remain backward-compatible within major format version `1` and must be synchronized with `Oru-Maker-Core/docs/format-spec.md`.

@@ -15,9 +15,7 @@ exclude = [
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
-repository = "https://github.com/seyalco/Oru-Viewer"
-homepage = "https://github.com/seyalco/Oru-Viewer"
-authors = ["Seyal Zavira <seyal@seyalcraft.net>"]
+repository = "https://github.com/seyalco/Oru-Viewer-Core"
 
 [workspace.dependencies]
 oru-format = { path = "crates/oru-format" }

@@ -2,18 +2,8 @@ name: Mobile & Desktop Native Builds
 
 on:
   push:
-    branches: [main]
-    paths:
-      - 'crates/**'
-      - 'ui/**'
-      - 'apps/viewer-tauri/**'
-      - '.github/workflows/build-mobile.yml'
-  pull_request:
-    paths:
-      - 'crates/**'
-      - 'ui/**'
-      - 'apps/viewer-tauri/**'
-      - '.github/workflows/build-mobile.yml'
+    tags:
+      - 'v*'
   workflow_dispatch:
 
 jobs:
